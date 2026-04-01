@@ -1,0 +1,14 @@
+text_preview,classification,credibility_score,confidence,sentiment_score,fake_keyword_count,named_entity_count,fake_keywords_found
+"NASA scientists confirmed the discovery of water ice near the Moon's south pole,",Likely Real,100.0,High,1.0,0,1,
+The World Health Organization released updated guidelines for influenza vaccinat,Likely Real,100.0,High,0.0,0,3,
+Harvard University researchers published a study in Nature showing a link betwee,Likely Real,100.0,High,0.0,0,2,
+The United Nations climate summit concluded with 140 countries agreeing to reduc,Likely Real,100.0,High,0.0,0,2,
+Reuters reported that the Federal Reserve held interest rates steady following i,Likely Real,100.0,High,0.0,0,2,
+SHOCKING miracle cure for cancer exposed! Secret banned treatment that doctors d,Possibly Fake,43.0,Low,0.0,6,1,"shocking, miracle, cure, exposed, secret, banned"
+Unbelievable conspiracy proof! Government scam hoax to lie about climate fraud r,Possibly Fake,23.0,Very Low,0.0,8,1,"unbelievable, conspiracy, proof, scam, hoax, lie, fraud, anonymous"
+URGENT: Fake vaccine propaganda exposed! Secret depopulation agenda alleged by u,Possibly Fake,46.0,Low,-1.0,6,2,"urgent, fake, propaganda, exposed, secret, alleged"
+Shocking fraud: Big Pharma miracle pill scam banned in Europe! Urgent warning fo,Possibly Fake,52.0,Low,0.0,6,4,"shocking, fraud, miracle, scam, banned, urgent"
+Sensational: Celebrity secret scandal exposed in bombshell hoax documentary — yo,Possibly Fake,53.0,Low,0.0,5,1,"sensational, secret, exposed, hoax, lie"
+"The government announced a new policy on renewable energy, with experts divided ",Likely Real,85.0,High,0.0,0,0,
+Scientists at Oxford University are developing what some call a miracle treatmen,Likely Real,100.0,High,0.0,1,3,miracle
+Breaking: Multiple world leaders gathered in Paris to discuss urgent climate act,Likely Real,91.0,High,0.0,2,2,"breaking, urgent"
